@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "Mystery dots",
+  "short_name": "Mystery dots",
+  "description": "Join the dots to find the hidden picture, then color it in.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffd94f",
+  "theme_color": "#ffd94f",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
